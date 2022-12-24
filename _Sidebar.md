@@ -8,7 +8,7 @@
 ## Rule
 
 - ### [협업 가이드라인](https://www.notion.so/Collaboration-Guideline-Template-535fbc7b5dd04ea89edb0904d6d162c0)
-- ### [Code 컨벤션 - 준비중]()
+- ### [Code 컨벤션 - 수정중!](https://github.com/Pinterest-Clone-Group/frontend/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 
 ## 학습 & 트러블 슈팅일지
