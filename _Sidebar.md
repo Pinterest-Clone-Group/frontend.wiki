@@ -3,7 +3,7 @@
 - ### [팀 전체 노션](https://www.notion.so/Pinterest-Clone-Project-SA-1-5488f71ae2cc4ec08e92b86d356086ab)
 - ### [와이어프레임 & 디자인](https://www.figma.com/file/38dehNIuXVt9FzSEuSmtaa/Pinterest-clone?node-id=62%3A2&t=T2lrg70hD3TmtAcK-1)
 - ### [API docs](https://www.notion.so/07a7d9ee7e8045fba1bdc139d701dad1?v=1a19f57c31984dba9d1f4ebf071f3d92)
-- ### [개발 백로그 - 준비중]()
+- ### [개발 백로그](https://docs.google.com/spreadsheets/d/1VweP_BmV72xyPMLvCCuBWbIWw4yrl4QF6tkZXwqmJug/edit#gid=0)
 
 ## Rule
 
